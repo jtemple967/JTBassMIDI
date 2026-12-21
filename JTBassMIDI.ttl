@@ -13,6 +13,7 @@
 <https://github.com/jtemple967/JTBassMIDI>
 	a lv2:Plugin , lv2:MIDIPlugin ;
 	doap:name "JTBassMIDI" ;
+	lv2:shortName "BMidi" ;
 	doap:license <http://opensource.org/licenses/GPL-3.0> ;
 	doap:maintainer [
 		a foaf:Person ;
